@@ -1,0 +1,20 @@
+[project]
+name = "hypixel-bazsnap"
+version = "0.1.0"
+description = "Long-running snapshotter for Hypixel Skyblock Bazaar data (Parquet + ZSTD)"
+requires-python = ">=3.13"
+readme = "README.md"
+authors = [{ name = "JaegyuDev", email = "jaegyu@jaegyu.dev" }]
+
+# Depends on your bazpy client package
+dependencies = [
+  "bazpy @ git+https://github.com/JaegyuDev/BazPy.git",
+  "zstandard>=0.24.0",
+]
+
+[project.scripts]
+bazsnap = "bazsnap.main:main"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
